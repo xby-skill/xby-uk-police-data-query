@@ -1,0 +1,42 @@
+{
+  "name": "xby-uk-police-data-query",
+  "version": "1.0.0",
+  "description": "一个提供英国警察数据查询的MCP服务器，包括犯罪记录、警察部队、社区信息和拦截搜查数据。",
+  "keywords": [
+    "xby-uk-police-data-query",
+    "xby",
+    "uk",
+    "police",
+    "data",
+    "query",
+    "警察",
+    "数据",
+    "查询",
+    "服务"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-uk-police-data-query.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-uk-police-data-query/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
